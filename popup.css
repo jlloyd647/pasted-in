@@ -1,0 +1,26 @@
+body {
+    width: 300px;
+    padding: 16px;
+    font-family: system-ui, sans-serif;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input,
+button {
+    padding: 10px;
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    font-size: 12px;
+}

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "PastedIn",
+  "version": "0.0.1",
+  "description": "Your LinkedIn URL. One shortcut away.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PastedIn"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "paste-linkedin": {
+      "suggested_key": {
+        "default": "Alt+L"
+      },
+      "description": "Paste your LinkedIn URL"
+    }
+  }
+}

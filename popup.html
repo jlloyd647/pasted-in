@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PastedIn</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <header>
+        <h1>PastedIn</h1>
+        <p>Your profile. One shortcut away.</p>
+    </header>
+
+    <main>
+        <label for="linkedin-url">Your LinkedIn URL</label>
+
+        <input
+            id="linkedin-url"
+            type="url"
+            placeholder="https://linkedin.com/in/..."
+        />
+
+        <button id="save-url">Save URL</button>
+        <button id="copy-url">Copy URL</button>
+
+        <p id="status" role="status"></p>
+    </main>
+
+    <footer>
+        Quick paste: <kbd>Alt</kbd> + <kbd>L</kbd>
+    </footer>
+
+    <script src="popup.js"></script>
+</body>
+</html>
