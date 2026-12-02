@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PastedIn - Test Page</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        input, textarea, [contenteditable] {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 12px;
+            font: inherit;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        h2 {
+            font-size: 18px;
+            margin-top: 0;
+        }
+
+        p {
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <h1>PastedIn Test Suite</h1>
+    <p>Focus a field and press Alt + L.</p>
+
+    <section>
+        <h2>1. Standard Text Input</h2>
+        <p>Should insert the saved URL.</p>
+        <input type="text" placeholder="Paste here">
+    </section>
+
+    <section>
+        <h2>2. URL Input</h2>
+        <p>Simulates a typical job application field.</p>
+        <input type="url" placeholder="LinkedIn profile URL">
+    </section>
+
+    <section>
+        <h2>3. Text Area</h2>
+        <p>Should insert at the current cursor position.</p>
+        <textarea rows="4">My LinkedIn profile: </textarea>
+    </section>
+
+    <section>
+        <h2>4. Selection Replacement</h2>
+        <p>Highlight the placeholder text before using the shortcut.</p>
+        <input type="text" value="REPLACE_ME">
+    </section>
+
+    <section>
+        <h2>5. Rich Text Editor</h2>
+        <p>Should insert into a contenteditable element.</p>
+        <div contenteditable="true">My profile: </div>
+    </section>
+
+    <section>
+        <h2>6. Read-Only Input</h2>
+        <p>Should remain unchanged.</p>
+        <input type="text" value="Do not modify" readonly>
+    </section>
+
+    <section>
+        <h2>7. Disabled Input</h2>
+        <p>Should remain unchanged.</p>
+        <input type="text" value="Do not modify" disabled>
+    </section>
+
+    <section>
+        <h2>8. Password Input</h2>
+        <p>Ideally, PastedIn should ignore password fields.</p>
+        <input type="password" placeholder="Do not paste here">
+    </section>
+
+    <section>
+        <h2>9. No Active Input</h2>
+        <p>Click this paragraph and use the shortcut.
+           Nothing should happen.</p>
+    </section>
+
+    <button onclick="location.reload()">Reset Tests</button>
+</body>
+</html>

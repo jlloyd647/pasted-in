@@ -8,6 +8,10 @@
     "activeTab",
     "scripting"
   ],
+  "host_permissions": [
+      "https://jobs.ashbyhq.com/*",
+      "https://*.greenhouse.io/*"
+  ],
   "action": {
     "default_popup": "popup.html",
     "default_title": "PastedIn"
